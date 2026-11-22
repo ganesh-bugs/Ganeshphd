@@ -38,6 +38,30 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-11-22",
+    headline: "Measuring ethical behaviour, and the problematization statement",
+    did: [
+      "Read Kaptein (2008) on developing a measure of unethical behaviour in the workplace, and added my notes to the reading sheet",
+      "Drafted the assumption and problematization statement for the seminar in two rounds; version 2 is now frozen (below)",
+      "Added Hinkin (1998) and Hinkin (1995) on scale development to my reading list",
+      "No work on 21 November; shifted the plan by one day — the seminar deck is now due on 4 December"
+    ],
+    questions: [
+      "Why did Kaptein reword positively worded business-code items into negative (unethical) items? Can positive wording be used to build a measure of ethical workplace behaviour?",
+      "Where can items for extraordinary ethical behaviour come from? Possible sources: newspaper and business magazine articles, organisational ethics or integrity awards, and journal articles on extraordinary ethical behaviour."
+    ],
+    highlight: {
+      title: "Assumption and problematization statement — version 2",
+      text: "Behavioural ethics research and organizational practice treat ethical behaviour as a baseline obligation, commonly understood as the absence of wrongdoing. Kaptein (2008) defines ethical behaviour as adherence to norms and measures only violations. Hence deterring unethical behaviour is taken to be enough. However, Tenbrunsel & Messick (1999) challenge this, stating that deterrence has its own side effects. Their experimental study found that under strong sanctions, people cooperated for business rather than ethical reasons. Moreover, another study by Weaver & Trevino (1999) found that a values-based approach contributed more than a compliance-based approach, which they explain in terms of role identity and perceived organizational support. Beyond all of these, Kish-Gephart et al. (2010) note that the organizational context also shapes ethical conduct. A major review of the field (Trevino et al., 2014) defines extraordinary ethical behaviour as going beyond society's moral minima, focuses primarily on unethical and routine ethical behaviour, and calls for research that encourages ethical behaviour as well as preventing unethical behaviour. Such extraordinary ethical behaviour, being beyond the minimum, is by nature discretionary. So, if ethical behaviour is more than the absence of wrongdoing, then what enables employees to behave ethically, especially in extraordinary ways. More importantly, do those enablers differ from what deters wrong doing?"
+    },
+    decided: [],
+    next: [
+      "Read Suddaby (2010) and Hinkin (1998)",
+      "Build the construct-boundary table"
+    ],
+    blockers: []
+  },
+  {
     date: "2026-11-20",
     headline: "The nature of PsyCap: completing the capacity comparison",
     did: [
@@ -48,9 +72,13 @@ const LOG = [
     takeaways: [
       "All four PsyCap components are state-like; their workplace outcomes are performance, satisfaction, commitment, retention, health and happiness.",
       "Overlaps with moral conation: hope's agency may resemble moral ownership's responsibility; PsyCap efficacy and moral efficacy share the same core definition but differ in target (a work task versus the moral domain), and moral efficacy also includes persistence in the face of moral adversity; resilience overlaps partly with moral efficacy's persistence and with moral courage.",
-      "My view: high efficacy, resilience and optimism could each support unethical action — for example, confidence in getting away with it, confidence in handling any consequence, or the belief that outcomes will be positive."
+      "My view: high efficacy, resilience and optimism could each support unethical action — for example, confidence in getting away with it, confidence in handling any consequence, or the belief that outcomes will be positive.",
+      "Calling out interviewer bias belongs to both the work domain (hiring good candidates) and the moral domain (fairness to the candidate)."
     ],
-    decided: [],
+    decided: [
+      "Ethical workplace behaviour is the fixed outcome of the thesis; all other variables are open to change where the literature supports it",
+      "All journal citations will come from A* or A journals on the ABDC 2025 list"
+    ],
     next: [
       "Close read of Kaptein (2008)",
       "Draft assumption v1 and problematization statement v1"
@@ -173,6 +201,15 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Kaptein, M.",
+    year: 2008,
+    title: "Developing a measure of unethical behavior in the workplace: A stakeholder perspective",
+    journal: "Journal of Management, 34(5), 978–1008",
+    link: "https://doi.org/10.1177/0149206308318614",
+    type: "Measure development",
+    read: "2026-11-22"
+  },
   {
     authors: "Luthans, F., Avolio, B. J., Avey, J. B., & Norman, S. M.",
     year: 2007,

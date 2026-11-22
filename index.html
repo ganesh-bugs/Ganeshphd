@@ -55,6 +55,9 @@
   .t-did{background:var(--accent-soft);color:var(--accent)}
   .t-dec{background:var(--green-soft);color:var(--green)}
   .t-take{background:#f1ecf8;color:#5b3f8c}
+  .t-q{background:#e7f4f6;color:#1d6a78}
+  .t-hl{background:#eef0f3;color:var(--ink);text-transform:none;letter-spacing:0;font-size:.78rem}
+  blockquote.hl{margin:.6rem 0 0;padding:14px 18px;background:#f7f8fa;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;line-height:1.65}
   .t-next{background:var(--grey-soft);color:var(--muted)}
   .t-blk{background:var(--amber-soft);color:var(--amber)}
 
@@ -345,6 +348,8 @@
     <h3>${esc(e.headline || "")}</h3>
     ${block(e.did,"Worked on","t-did")}
     ${block(e.takeaways,"Takeaways","t-take",true)}
+    ${block(e.questions,"Questions I'm exploring","t-q")}
+    ${e.highlight ? `<div class="blk"><span class="tag t-hl">${esc(e.highlight.title)}</span><blockquote class="hl">${esc(e.highlight.text)}</blockquote></div>` : ""}
     ${block(e.decided,"Decided","t-dec")}
     ${block(e.next,"Next","t-next")}
     ${block(e.blockers,"Waiting on","t-blk")}
