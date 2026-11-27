@@ -14,7 +14,7 @@ const SITE = {
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
   currentStage: "Preparing for the pre-proposal seminar (presentation only)",
-  nextMilestone: "Pre-proposal seminar — mid-December 2026",
+  nextMilestone: "Seminar deck ready by 8 December; pre-proposal seminar mid-December 2026",
   focusThisWeek: [
     "Problematising the assumptions behind the CQE research questions",
     "Testing whether the behavioural ethics literature is built around preventing wrongdoing",
@@ -37,6 +37,33 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-11-27",
+    headline: "Construct clarity, measure development and a revised definition of ethical workplace behaviour",
+    did: [
+      "Read Suddaby (2010) on construct clarity and Hinkin (1998) on developing survey measures, and added notes on both to my reading sheet",
+      "Started a construct-boundary table comparing unethical, routine ethical and extraordinary ethical behaviour with OCB, CWB/deviance, compliance and employee voice (definition, norms, discretion, cost, typical measure, overlap, source); cells without a source are left blank",
+      "Critiqued the CQE definition of ethical workplace behaviour against Suddaby's criteria and revised it (version 2 below)",
+      "No reading on 23–26 November; shifted the plan by four days — the seminar deck is now due on 8 December"
+    ],
+    takeaways: [
+      "Suddaby: construct clarity has four elements — definitions, scope conditions, relationships with other constructs, and coherence. A good definition captures the essential properties, avoids tautology and is parsimonious; scope conditions cover space, time and values. Clarifying my constructs and their related constructs is critical.",
+      "Hinkin: scale development has six steps — item generation, questionnaire administration, initial item reduction, confirmatory factor analysis, convergent/discriminant validity, and replication. Items can be generated deductively or inductively, and content validity is checked before items are finalised. If I build a new measure of ethical workplace behaviour, this process applies, and an inductive approach may be needed.",
+      "The CQE definition of ethical workplace behaviour does not meet Suddaby's criteria: 'voluntary' builds in discretion without evidence; requiring conformity to both moral norms and organisational standards conflicts with Treviño et al. (2014), since a behaviour can be consistent with one and not the other; and it tries to be all-encompassing, so it is not parsimonious and its words can be misread."
+    ],
+    highlight: {
+      title: "Definition of ethical workplace behaviour — version 2 (tentative)",
+      text: "Ethical workplace behaviour is defined as any workplace behaviour by employees that is subject to moral judgement and conform to society's moral minima or voluntarily going beyond it. (Source to cite: Treviño, den Nieuwenboer & Kish-Gephart, 2014, p. 636.)"
+    },
+    decided: [
+      "Tentative: adopt definition version 2 of ethical workplace behaviour for now"
+    ],
+    next: [
+      "Read the 'Ability' section of Moore & Gino (2015)",
+      "Read Hannah, Avolio & Walumbwa (2011)"
+    ],
+    blockers: []
+  },
   {
     date: "2026-11-22",
     headline: "Measuring ethical behaviour, and the problematization statement",
@@ -201,6 +228,24 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Suddaby, R.",
+    year: 2010,
+    title: "Editor's comments: Construct clarity in theories of management and organization",
+    journal: "Academy of Management Review, 35(3), 346–357",
+    link: "https://doi.org/10.5465/amr.35.3.zok346",
+    type: "Editorial essay",
+    read: "2026-11-27"
+  },
+  {
+    authors: "Hinkin, T. R.",
+    year: 1998,
+    title: "A brief tutorial on the development of measures for use in survey questionnaires",
+    journal: "Organizational Research Methods, 1(1), 104–121",
+    link: "https://doi.org/10.1177/109442819800100106",
+    type: "Methodological",
+    read: "2026-11-27"
+  },
   {
     authors: "Kaptein, M.",
     year: 2008,
