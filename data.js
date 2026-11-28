@@ -38,6 +38,35 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-11-28",
+    headline: "Capacity to act ethically: self-control and moral courage",
+    did: [
+      "Read the 'Ability' section of Moore & Gino (2015), and Hannah, Avolio & Walumbwa (2011) on authentic leadership, moral courage and ethical and pro-social behaviour, with the authors' 2014 addendum",
+      "Added notes on both papers to my reading sheet, and a separate moral courage row to my capacity comparison",
+      "Added rows for ethical behaviour, moral courage and pro-social behaviour to the construct-boundary table",
+      "Added the antecedents from Moore & Gino's 'Ability' section to my antecedent tally and recoded earlier rows",
+      "Checked whether Moore & Gino (2015) or the studies I am using from it are among Francesca Gino's retracted papers"
+    ],
+    takeaways: [
+      "Moore & Gino: 'ability' is mainly the ability to resist temptation, which can be exhausted; there is not enough evidence that it covers proactive or extraordinary ethical behaviour. It resembles PsyCap as a reservoir.",
+      "Moore & Gino use 'moral' and 'ethical' as synonyms (p. 240) — I may need to state the same assumption. They also argue that ethics does not admit much precision (p. 240), which is in tension with Suddaby (2010).",
+      "Hannah et al.: moral courage may explain why one person acts on a moral judgement and another does not (p. 556) — for example, calling out interviewer bias. Few studies test moral courage → behaviour or its antecedents (p. 556), so moral courage could be a thesis variable.",
+      "Authentic leadership must be distinguished from ethical leadership (p. 563). Moral courage as a psychological resource for agency (p. 560) is close to how I framed PsyCap.",
+      "The 2014 addendum corrects some figures without changing the results; the fully saturated partial-mediation model was not supported. The evidence still supports (authentic) leadership as an antecedent of this capacity.",
+      "Pro-social behaviour looks like a subset of OCB. The definition of moral courage (acting despite danger or personal cost) supplies the 'cost to the person' cell of my construct-boundary table.",
+      "Updated antecedent tally: 30 of 43 antecedents were studied only against unethical outcomes; 6 touch the proactive side. This counts mentions across four sources — a purposive check, not a systematic review."
+    ],
+    decided: [],
+    next: [
+      "Read Koopman et al. (2019) on ethical leadership as a substitute for justice enactment",
+      "Read Hoch et al. (2018) on whether ethical, authentic and servant leadership add anything beyond transformational leadership",
+      "Ng & Feldman (2015) on hold until I can get access to it"
+    ],
+    blockers: [
+      "Access to Ng & Feldman (2015)"
+    ]
+  },
+  {
     date: "2026-11-27",
     headline: "Construct clarity, measure development and a revised definition of ethical workplace behaviour",
     did: [
@@ -228,6 +257,33 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Moore, C., & Gino, F.",
+    year: 2015,
+    title: "Approach, ability, aftermath: A psychological process framework of unethical behavior at work",
+    journal: "Academy of Management Annals, 9(1), 235–289 (read: 'Ability' section)",
+    link: "https://doi.org/10.1080/19416520.2015.1011522",
+    type: "Review",
+    read: "2026-11-28"
+  },
+  {
+    authors: "Hannah, S. T., Avolio, B. J., & Walumbwa, F. O.",
+    year: 2011,
+    title: "Relationships between authentic leadership, moral courage, and ethical and pro-social behaviors",
+    journal: "Business Ethics Quarterly, 21(4), 555–578",
+    link: "https://doi.org/10.5840/beq201121436",
+    type: "Empirical",
+    read: "2026-11-28"
+  },
+  {
+    authors: "Hannah, S. T., Avolio, B. J., & Walumbwa, F. O.",
+    year: 2014,
+    title: "Addendum to \"Relationships between authentic leadership, moral courage, and ethical and pro-social behaviors\"",
+    journal: "Business Ethics Quarterly, 24(2), 277–279",
+    link: "https://doi.org/10.5840/beq201453011",
+    type: "Correction",
+    read: "2026-11-28"
+  },
   {
     authors: "Suddaby, R.",
     year: 2010,
