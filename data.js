@@ -38,6 +38,31 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-11-29",
+    headline: "Where ethical leadership sits: justice, and other forms of positive leadership",
+    did: [
+      "Read Koopman et al. (2019) on ethical leadership as a substitute for justice enactment, and Hoch et al. (2018), a meta-analysis on whether ethical, authentic and servant leadership add anything beyond transformational leadership",
+      "Read Hoch et al. (2018) in place of Ng & Feldman (2015), which I could not access",
+      "Added notes on both papers to my reading sheet; added no rows to the antecedent tally, because the tally tracks antecedents of ethical or unethical behaviour and these papers are about ethical leadership itself"
+    ],
+    takeaways: [
+      "Koopman et al.: justice perceptions are 'ethics-laden' as well as justice-laden. Ethical leadership substitutes for a supervisor's justice enactment (supported). The moderated mediation to OCB was mixed (OCB towards the organisation supported; towards individuals p = .055); to counterproductive behaviour it was supported. The justice perceptions in this paper are the organisational justice my thesis uses.",
+      "Ethical leaders may not always enact justice — because of resource costs, competing goals, equality versus equity, or discipline. Low ethical leadership is not the same as unethical leadership.",
+      "My take: ethical leadership moderates the link between justice enactment and justice perceptions; under high ethical leadership, ethical leadership alone shapes justice perceptions. Ethical leadership could also be a direct antecedent of justice perceptions — a possible chain of ethical leadership → justice perceptions → ethical behaviour. If ethical leadership is used as a moderator, how high and low ethical leadership are defined matters.",
+      "Koopman et al. measured justice with Colquitt (2001), ethical leadership with Brown et al. (2005), and OCB with Lee & Allen (2002). Ethical or unethical workplace behaviour was not measured.",
+      "Hoch et al.: transformational leadership correlates highly with authentic and ethical leadership. As currently measured, authentic and ethical leadership add little beyond transformational leadership, except for a few outcomes — ethical leadership explains substantial additional variance in deviance (p. 519) and is relatively important for job satisfaction."
+    ],
+    decided: [],
+    next: [
+      "Read Peterson et al. (2011)",
+      "Targeted reading of Hinkin (1995)",
+      "Den Hartog (2015), if time"
+    ],
+    blockers: [
+      "Access to Ng & Feldman (2015)"
+    ]
+  },
+  {
     date: "2026-11-28",
     headline: "Capacity to act ethically: self-control and moral courage",
     did: [
@@ -257,6 +282,24 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Koopman, J., Scott, B. A., Matta, F. K., Conlon, D. E., & Dennerlein, T.",
+    year: 2019,
+    title: "Ethical leadership as a substitute for justice enactment: An information-processing perspective",
+    journal: "Journal of Applied Psychology, 104(9), 1103–1116",
+    link: "https://doi.org/10.1037/apl0000403",
+    type: "Empirical",
+    read: "2026-11-29"
+  },
+  {
+    authors: "Hoch, J. E., Bommer, W. H., Dulebohn, J. H., & Wu, D.",
+    year: 2018,
+    title: "Do ethical, authentic, and servant leadership explain variance above and beyond transformational leadership? A meta-analysis",
+    journal: "Journal of Management, 44(2), 501–529",
+    link: "https://doi.org/10.1177/0149206316665461",
+    type: "Meta-analysis",
+    read: "2026-11-29"
+  },
   {
     authors: "Moore, C., & Gino, F.",
     year: 2015,
