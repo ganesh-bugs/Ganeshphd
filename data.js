@@ -38,6 +38,36 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-11-30",
+    headline: "PsyCap over time, scale development practice and the ethical leadership literature",
+    did: [
+      "Read Peterson et al. (2011), a longitudinal study of PsyCap and performance; Hinkin (1995), a review of scale development practices; and Den Hartog (2015), a review of ethical leadership",
+      "Added notes on all three papers to my reading sheet",
+      "Recoded the antecedent tally: deviance and counterproductive-behaviour outcomes are now flagged separately as organisational-norm deviance, and Hoch et al. (2018) is added (ethical leadership → deviance)"
+    ],
+    takeaways: [
+      "Peterson et al.: PsyCap changes within individuals over time (state-like), and change in PsyCap relates to change in supervisor-rated performance and sales. No moral or ethical outcome is studied, and what drives change in PsyCap is unexplored — something my model could address.",
+      "PsyCap can be thought of as a reservoir (p. 433). I am exploring whether it could be framed as a 'moral reservoir' — to be checked against the literature before making any claim.",
+      "Hinkin (1995): content, criterion-related and construct validity plus internal consistency; deductive versus inductive item generation; avoid reverse-scored items; about 150 respondents for exploratory and 200 for confirmatory factor analysis; avoid new scales where validated measures exist. Scale development could be a thesis in itself; adapting a scale may be faster but still needs validation.",
+      "Den Hartog: Brown et al.'s (2005) definition and 10-item scale are the most used; ethical leadership combines the 'moral person' and the 'moral manager'; its discriminant and incremental validity need work; low ethical leadership is not high unethical leadership.",
+      "In the ethical leadership literature, behavioural outcomes are mostly OCB or deviance — very few studies use employees' ethical behaviour — which supports building a separate measure of ethical workplace behaviour. Ethical leadership is operationalised as perceived leader behaviour; I need to check whether the scale captures both the moral person and the moral manager.",
+      "On OCB: it may contain ethical behaviour but goes beyond it (people-related behaviours, alignment with organisational norms). I am not sure OCB scales measure any moral dimension.",
+      "Updated antecedent tally: 31 of 44 antecedents were studied only against unethical outcomes; 7 of these are organisational-norm deviance, so excluding them it is 24 of 37. 6 touch the proactive side. Mentions across five sources — a purposive check, not a systematic review."
+    ],
+    decided: [
+      "Tentative: in the antecedent tally, deviance and counterproductive-behaviour outcomes count as unethical, because they carry an ethical connotation — flagged separately so the tally can be reported both ways"
+    ],
+    next: [
+      "Read Mitchell & James (2001) on time in theory building",
+      "Read Gioia, Corley & Hamilton (2013) on qualitative rigour in inductive research",
+      "Shortlist methods references for after the decision day",
+      "Confirm how Kish-Gephart et al. (2010) define the unethical outcome"
+    ],
+    blockers: [
+      "Access to Ng & Feldman (2015)"
+    ]
+  },
+  {
     date: "2026-11-29",
     headline: "Where ethical leadership sits: justice, and other forms of positive leadership",
     did: [
@@ -282,6 +312,33 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Peterson, S. J., Luthans, F., Avolio, B. J., Walumbwa, F. O., & Zhang, Z.",
+    year: 2011,
+    title: "Psychological capital and employee performance: A latent growth modeling approach",
+    journal: "Personnel Psychology, 64(2), 427–450",
+    link: "https://doi.org/10.1111/j.1744-6570.2011.01215.x",
+    type: "Empirical",
+    read: "2026-11-30"
+  },
+  {
+    authors: "Hinkin, T. R.",
+    year: 1995,
+    title: "A review of scale development practices in the study of organizations",
+    journal: "Journal of Management, 21(5), 967–988",
+    link: "https://doi.org/10.1177/014920639502100509",
+    type: "Review",
+    read: "2026-11-30"
+  },
+  {
+    authors: "Den Hartog, D. N.",
+    year: 2015,
+    title: "Ethical leadership",
+    journal: "Annual Review of Organizational Psychology and Organizational Behavior, 2, 409–434",
+    link: "https://doi.org/10.1146/annurev-orgpsych-032414-111237",
+    type: "Review",
+    read: "2026-11-30"
+  },
   {
     authors: "Koopman, J., Scott, B. A., Matta, F. K., Conlon, D. E., & Dennerlein, T.",
     year: 2019,
