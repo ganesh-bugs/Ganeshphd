@@ -38,6 +38,27 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-12-01",
+    headline: "Time in theory: when things happen",
+    did: [
+      "Read Mitchell & James (2001) on building theory that specifies time, and added my notes to the reading sheet",
+      "Obtained Ng & Feldman (2015) and four methods papers to read next: Podsakoff et al. (2003), Aguinis, Edwards & Bradley (2017), Ployhart & Vandenberg (2010) and Spector (2019)",
+      "Received feedback from my guide; reviewing it on 2 December before the next decisions",
+      "Not done today: Gioia et al. (2013) and decision-day preparation"
+    ],
+    takeaways: [
+      "Mitchell & James: theory should inform method on five aspects of time — lag, duration, rate of change, dynamic relationships and reciprocal causation. They set out eight X–Y configurations (from simple causation to mediation and moderation) and three standards for causality: X precedes Y, X and Y covary, and no third variable explains the relationship.",
+      "Measurement needs attention to timing, frequency and the stability of what is measured. Effects follow a causal cycle (equilibration, equilibrium and entropic periods), and suitable analytical tools include hierarchical linear modelling, latent growth modelling and pooled time series. The paper also gives steps for theorising time.",
+      "For my thesis: I need to theorise the time element of my model — how long before PsyCap is affected, how fast it changes, and how long the change lasts."
+    ],
+    decided: [],
+    next: [
+      "Review my guide's feedback against my decisions so far",
+      "Re-plan the remaining days before the seminar deck (due 8 December)"
+    ],
+    blockers: []
+  },
+  {
     date: "2026-11-30",
     headline: "PsyCap over time, scale development practice and the ethical leadership literature",
     did: [
@@ -316,6 +337,15 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Mitchell, T. R., & James, L. R.",
+    year: 2001,
+    title: "Building better theory: Time and the specification of when things happen",
+    journal: "Academy of Management Review, 26(4), 530–547",
+    link: "https://doi.org/10.2307/3560240",
+    type: "Conceptual",
+    read: "2026-12-01"
+  },
   {
     authors: "Peterson, S. J., Luthans, F., Avolio, B. J., Walumbwa, F. O., & Zhang, Z.",
     year: 2011,
