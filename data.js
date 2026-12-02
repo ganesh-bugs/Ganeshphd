@@ -13,12 +13,12 @@ const SITE = {
     "Organisational justice, psychological capital and ethical workplace behaviour: the role of ethical leadership across generational cohorts in Indian organisations",
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
-  currentStage: "Preparing for the pre-proposal seminar (presentation only)",
+  currentStage: "Preparing for the pre-proposal seminar — a progress-update presentation to the DAC",
   nextMilestone: "Seminar deck ready by 8 December; pre-proposal seminar mid-December 2026",
   focusThisWeek: [
-    "Problematising the assumptions behind the CQE research questions",
-    "Testing whether the behavioural ethics literature is built around preventing wrongdoing",
-    "Deciding how the thesis treats routine versus extraordinary ethical behaviour"
+    "Situation strength and when individual capacities matter for ethical behaviour",
+    "Power and agency as employees grow through levels",
+    "Building the seminar storyline and deck"
   ]
 };
 
@@ -37,6 +37,38 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-12-02",
+    headline: "Resetting direction: situation strength, the Gioia method and grit",
+    did: [
+      "Reviewed my guide's feedback against my decisions so far and reset the direction of the work",
+      "Read Meyer, Dalal & Hermida (2010), Gioia, Corley & Hamilton (2013) and Credé, Tynan & Harms (2017), and added my notes to the reading sheet",
+      "Revised the plan for the days before the seminar deck (due 8 December); some readings moved to after the seminar"
+    ],
+    takeaways: [
+      "Meyer, Dalal & Hermida: situational strength has four facets — clarity, consistency, constraints and consequences. The authors link informational justice to clarity, process and decision control to constraints, and justice consistency to consistency (p. 135); linking consequences to interpersonal justice is my own inference. They also note that voice and process control make situations weaker, not stronger.",
+      "In their review, situation strength moderated trait–outcome relationships (stronger in weak situations) in 58% of 352 tests; the authors call this support \"middling\" (p. 133) and note frequent low statistical power (p. 134), while support for restriction of variance is \"fairly convincing\" (p. 133).",
+      "For my thesis: codes of conduct, supervisor support, monitoring, and rewards and punishments map onto the four facets. Routine ethical behaviour may occur in strong situations, while crises and extraordinary situations are weaker (unclear, conflicting cues, uncertain consequences), so some individual capacity may decide how an employee behaves — candidates include moral courage, moral identity and self-efficacy. A strong situation is not necessarily an ethical one: strong cues towards targets at any cost would make unethical behaviour uniform, and facets can conflict.",
+      "Gioia, Corley & Hamilton: a systematic route from first-order concepts to second-order themes, aggregate dimensions and a grounded model. For my thesis: this could be the method for a qualitative study, treating employees as knowledgeable agents recounting their growth through levels. Interviewing people of different ages at one point in time cannot separate generation, life stage and career stage, so career stage is the main lens and any generational differences are exploratory. The method builds concepts, not a scale, though its concepts can seed items later. I already hold some lenses (the agency chain, situation strength), so I should state them openly and treat the analysis as abductive; retrospective accounts carry recall bias.",
+      "Credé, Tynan & Harms: grit correlates very highly with conscientiousness and its higher-order structure is not confirmed; the meta-analysis has no ethical outcomes. For my thesis: grit looks a weak main antecedent — like PsyCap, it gives persistence without moral direction. If retained, use the perseverance facet and control for conscientiousness. Conscientiousness (and honesty–humility) and ethical behaviour may be the better lead to explore."
+    ],
+    highlight: {
+      title: "Routine ethical behaviour and situation strength",
+      text: "Organisations rely on codes of conduct and policy manuals to make situations stronger. The facets may not work the same way: with clarity and consistency, employees keep discretion over whether to follow the code; with constraints and consequences, they are pushed to follow it through monitoring and fear of punishment."
+    },
+    decided: [
+      "The seminar will be a progress update for the DAC; no model is needed and the variables need not be locked yet (confirmed)",
+      "Keep both routine and extraordinary ethical behaviour — they may have different enablers and follow different paths as employees grow (tentative)",
+      "Focus mainly on individual-level antecedents, with context as boundary conditions (tentative)",
+      "Agency is mainly the formal authority that comes with growth: tenure → formal authority → felt power, where either link can break for contextual reasons (tentative)",
+      "Keep ethical workplace behaviour defined by behaviour, not motive (tentative)"
+    ],
+    next: [
+      "Read DeCelles, DeRue, Margolis & Ceranic (2012) on when power leads to self-interested behaviour",
+      "Start the one-page storyline for the seminar"
+    ],
+    blockers: []
+  },
   {
     date: "2026-12-01",
     headline: "Time in theory: when things happen",
@@ -337,6 +369,33 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Meyer, R. D., Dalal, R. S., & Hermida, R.",
+    year: 2010,
+    title: "A review and synthesis of situational strength in the organizational sciences",
+    journal: "Journal of Management, 36(1), 121–140",
+    link: "https://doi.org/10.1177/0149206309349309",
+    type: "Review",
+    read: "2026-12-02"
+  },
+  {
+    authors: "Gioia, D. A., Corley, K. G., & Hamilton, A. L.",
+    year: 2013,
+    title: "Seeking qualitative rigor in inductive research: Notes on the Gioia methodology",
+    journal: "Organizational Research Methods, 16(1), 15–31",
+    link: "https://doi.org/10.1177/1094428112452151",
+    type: "Methodological",
+    read: "2026-12-02"
+  },
+  {
+    authors: "Credé, M., Tynan, M. C., & Harms, P. D.",
+    year: 2017,
+    title: "Much ado about grit: A meta-analytic synthesis of the grit literature",
+    journal: "Journal of Personality and Social Psychology, 113(3), 492–511",
+    link: "https://doi.org/10.1037/pspp0000102",
+    type: "Meta-analysis",
+    read: "2026-12-02"
+  },
   {
     authors: "Mitchell, T. R., & James, L. R.",
     year: 2001,
