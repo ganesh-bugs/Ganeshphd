@@ -38,6 +38,34 @@ const COMMENTS = {
 // ---------------------------------------------------------------------
 const LOG = [
   {
+    date: "2026-12-03",
+    headline: "Power, moral identity and the first storyline draft",
+    did: [
+      "Read DeCelles, DeRue, Margolis & Ceranic (2012) on when power leads to self-interested behaviour, and added my notes to the reading sheet, the Ethics tab and the Construct Boundary Table",
+      "Wrote the first draft of the one-page storyline for the seminar"
+    ],
+    takeaways: [
+      "DeCelles et al.: power corrupts people with a weak moral identity and enables those with a strong moral identity to act for the common good (p. 686); moral awareness explains why (p. 682).",
+      "For my thesis: as employees grow in an organisation, they may feel more powerful, and whether that feeling leads to ethical or unethical behaviour may depend on their moral identity and moral awareness — some moral variable comes into play.",
+      "The paper studies felt power, not formal authority (p. 682), and calls for testing among people with different amounts of actual power (p. 687), so the authority → felt power link in my chain is untested. Moral identity supplies direction and moral awareness supplies recognition; neither is a capacity to act. Moral identity is a candidate for the moral direction that PsyCap lacks.",
+      "Practical implication (p. 687): consider moral identity when promoting or empowering people — this fits the career-growth path."
+    ],
+    questions: [
+      "If self-interested behaviour comes at a cost to the organisation, can it be considered unethical?",
+      "Could feeling powerless push people towards unethical acts that restore a sense of agency, and how does moral identity interact with it? (My conjecture; powerlessness was not tested in the paper.)"
+    ],
+    highlight: {
+      title: "Storyline — first draft",
+      text: "Phenomenon: what aids ethical workplace behaviour, using my working definition. Problematization: ethical behaviour treated as the absence of wrongdoing. Emerging argument: some moral capacity may act as an antecedent — PsyCap has no moral connotation, so moral courage and moral conation are candidates. Codes of conduct strengthen situations: clarity and consistency leave employees discretion, while constraints and consequences push compliance."
+    },
+    decided: [],
+    next: [
+      "Finish the one-page storyline",
+      "Storyboard the seminar deck"
+    ],
+    blockers: []
+  },
+  {
     date: "2026-12-02",
     headline: "Resetting direction: situation strength, the Gioia method and grit",
     did: [
@@ -369,6 +397,15 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "DeCelles, K. A., DeRue, D. S., Margolis, J. D., & Ceranic, T. L.",
+    year: 2012,
+    title: "Does power corrupt or enable? When and why power facilitates self-interested behavior",
+    journal: "Journal of Applied Psychology, 97(3), 681–689",
+    link: "https://doi.org/10.1037/a0026811",
+    type: "Empirical",
+    read: "2026-12-03"
+  },
   {
     authors: "Meyer, R. D., Dalal, R. S., & Hermida, R.",
     year: 2010,
