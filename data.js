@@ -14,11 +14,11 @@ const SITE = {
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
   currentStage: "Preparing for the pre-proposal seminar — a progress-update presentation to the DAC",
-  nextMilestone: "Seminar deck ready by 8 December; pre-proposal seminar mid-December 2026",
+  nextMilestone: "Seminar deck ready by 16 December; pre-proposal seminar planned for 21 December 2026 (date to be confirmed)",
   focusThisWeek: [
-    "Situation strength and when individual capacities matter for ethical behaviour",
-    "Power and agency as employees grow through levels",
-    "Building the seminar storyline and deck"
+    "Finishing the seminar storyline and questions for the DAC",
+    "Storyboarding and building the seminar deck",
+    "Citation audit and mock seminars"
   ]
 };
 
@@ -37,6 +37,33 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-12-11",
+    headline: "Seminar storyline complete; questions for the DAC",
+    did: [
+      "Revised my plan for the seminar: the deck is to be ready by 16 December, and I am planning towards a seminar date of 21 December (not yet confirmed)",
+      "Redrafted the storyline: the phenomenon, the problematization and the emerging argument",
+      "Compiled the complete storyline in a Google Doc, \"Pre-proposal Seminar Notes\" (link below and in the Documents tab)",
+      "Drafted the questions I want to put to the DAC",
+      "Started identifying A/A* ethics and leadership journals to target for publication"
+    ],
+    takeaways: [
+      "Phenomenon: what enables ethical workplace behaviour, using my working definition (after Treviño et al., 2014, p. 636). The positive side is largely unstudied in the literature I have reviewed.",
+      "Problematization: research and practice treat ethical behaviour as a baseline obligation — the absence of wrongdoing — so deterring wrongdoing is taken to be enough. This assumption hides positive conduct, both routine and extraordinary, so my questions now cover both forms.",
+      "Emerging argument: a moral capacity may be needed to act ethically. PsyCap gives energy without moral direction; moral identity may supply direction and moral courage or conation the capacity — my own synthesis, not yet tested. Situation strength suggests individual antecedents matter more in weak situations, and extraordinary situations are likely to be weak, which makes the case for focusing on individual-level antecedents with context as a boundary condition."
+    ],
+    decided: [
+      "Priorities to raise with the DAC: the scope (routine and extraordinary ethical behaviour), the mechanism (intervening variables), and career stage in place of generational cohort (tentative)",
+      "Organisational justice and ethical leadership are contextual and will be settled later; I will keep the question on the CQE variables on the DAC slide and decide in the room whether to ask it"
+    ],
+    next: [
+      "Storyboard the seminar deck: one line per slide, about 13–14 main slides plus backups"
+    ],
+    links: [
+      { label: "Pre-proposal Seminar Notes (Google Doc)", url: "https://docs.google.com/document/d/1wbaiDAqUgvLBFOuMDvfm3snd2VEwmqOU1cN1484Mufg/edit?usp=sharing" }
+    ],
+    blockers: []
+  },
   {
     date: "2026-12-03",
     headline: "Power, moral identity and the first storyline draft",
@@ -354,6 +381,15 @@ const LOG = [
 //  DOCUMENTS — paste the Google Drive link for each file in "link".
 // ---------------------------------------------------------------------
 const DOCUMENTS = [
+  {
+    title: "Pre-proposal Seminar Notes",
+    type: "Google Doc",
+    version: "Storyline draft",
+    date: "2026-12-11",
+    status: "In progress",
+    note: "Complete storyline for the pre-proposal seminar: phenomenon, problematization, work done so far, emerging argument and questions for the DAC.",
+    link: "https://docs.google.com/document/d/1wbaiDAqUgvLBFOuMDvfm3snd2VEwmqOU1cN1484Mufg/edit?usp=sharing"
+  },
   {
     title: "Paper Summaries (reading notes)",
     type: "Google Sheet",

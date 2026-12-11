@@ -351,6 +351,7 @@
     ${block(e.questions,"Questions I'm exploring","t-q")}
     ${e.highlight ? `<div class="blk"><span class="tag t-hl">${esc(e.highlight.title)}</span><blockquote class="hl">${esc(e.highlight.text)}</blockquote></div>` : ""}
     ${block(e.decided,"Decided","t-dec")}
+    ${e.links && e.links.length ? `<div class="blk"><span class="tag t-did">Documents</span><ul class="clean">${e.links.map(l=>`<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join("")}</ul></div>` : ""}
     ${block(e.next,"Next","t-next")}
     ${block(e.blockers,"Waiting on","t-blk")}
     ${commentsHTML(e.date)}`;
