@@ -17,7 +17,7 @@ const SITE = {
   nextMilestone: "Seminar deck ready by 16 December; pre-proposal seminar planned for 21 December 2026 (date to be confirmed)",
   focusThisWeek: [
     "Seminar deck draft shared for feedback",
-    "Rehearsing and rewriting the speaker notes",
+    "Rehearsing and refining the deck",
     "Citation audit and mock seminars"
   ]
 };
@@ -43,11 +43,10 @@ const LOG = [
     request: "I would be grateful for your feedback on the first draft of my pre-proposal seminar deck (link below) — on the overall storyline and on any slide you feel should change before the seminar. You can reply to this email or add your comments on the progress page.",
     did: [
       "Finalised the storyboard: 14 main slides, from the CQE and what has changed since, through the phenomenon, the problematization, the research questions and the emerging argument, to the proposed design and my questions for the DAC",
-      "Prepared the first full draft of the seminar deck from the storyboard, with backup slides, references (all A*/A on ABDC 2025) and detailed speaker notes for every slide",
-      "Revised the speaker notes so that each paper is introduced — what it is about and how it was done — before the conclusion I draw from it",
+      "Prepared the first full draft of the seminar deck from the storyboard, with backup slides and references (all A*/A on ABDC 2025)",
       "Strengthened the rationale for felt power (slide 12, \"Why felt power? A career-growth path\")",
       "Added definitions of moral identity, moral conation and moral courage to the deck",
-      "Shared a copy of the deck (without speaker notes) for comments — link below and in the Documents tab"
+      "Shared the deck for comments — link below and in the Documents tab"
     ],
     takeaways: [
       "Felt power as a career-growth path: as employees grow, their authority and discretion grow; senior roles may be weaker situations (my inference from Meyer et al., 2010, not yet tested); authority enlarges the opportunity for both extraordinary ethical behaviour and wrongdoing; and power amplifies a person's direction, which is where moral identity matters (DeCelles et al., 2012).",
@@ -56,10 +55,10 @@ const LOG = [
     decided: [
       "Use Aquino & Reed's (2002) definition of moral identity",
       "Keep all five questions on the DAC slide, with the question on the CQE variables last",
-      "Questions are usually asked after each slide, so the hour covers the presentation and questions together; I will time the first mock seminar and mark which parts of the notes can be dropped if questions run long"
+      "Questions are usually asked after each slide, so the hour covers the presentation and questions together; I will time the first mock seminar"
     ],
     next: [
-      "Rehearse the deck from the speaker notes and rewrite the notes in my own words (13–14 December)",
+      "Rehearse and refine the deck (13–14 December)",
       "Citation audit and first mock seminar (15 December)"
     ],
     links: [
@@ -420,7 +419,7 @@ const DOCUMENTS = [
     version: "Draft 1",
     date: "2026-12-12",
     status: "Feedback requested",
-    note: "First full draft of the pre-proposal seminar deck (26 slides, without speaker notes), shared for comments.",
+    note: "First full draft of the pre-proposal seminar deck (26 slides), shared for comments.",
     link: "https://docs.google.com/presentation/d/1Z77a6ybtKG7YC3PoJjwVY6mUTu6_VVBf/edit?usp=sharing"
   },
   {
