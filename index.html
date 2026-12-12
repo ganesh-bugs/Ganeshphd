@@ -346,6 +346,7 @@
   const entryHTML = e => `
     <p class="date">${esc(fmtLong(e.date))}</p>
     <h3>${esc(e.headline || "")}</h3>
+    ${e.request ? `<div class="blk"><span class="tag t-hl">Feedback requested</span><blockquote class="hl">${esc(e.request)}</blockquote></div>` : ""}
     ${block(e.did,"Worked on","t-did")}
     ${block(e.takeaways,"Takeaways","t-take",true)}
     ${block(e.questions,"Questions I'm exploring","t-q")}
