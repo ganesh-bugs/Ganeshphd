@@ -348,6 +348,7 @@
     <h3>${esc(e.headline || "")}</h3>
     ${e.request ? `<div class="blk"><span class="tag t-hl">Feedback requested</span><blockquote class="hl">${esc(e.request)}</blockquote></div>` : ""}
     ${block(e.did,"Worked on","t-did")}
+    ${e.feedback && e.feedback.length ? `<div class="blk"><span class="tag t-q">Faculty feedback</span>${e.feedback.map(f=>`<p style="margin:.6em 0 .2em"><b>${esc(f.from)}</b></p><ol class="clean">${li(f.points)}</ol>`).join("")}</div>` : ""}
     ${block(e.takeaways,"Takeaways","t-take",true)}
     ${block(e.questions,"Questions I'm exploring","t-q")}
     ${e.highlight ? `<div class="blk"><span class="tag t-hl">${esc(e.highlight.title)}</span><blockquote class="hl">${esc(e.highlight.text)}</blockquote></div>` : ""}

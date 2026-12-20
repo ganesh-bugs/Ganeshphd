@@ -14,11 +14,10 @@ const SITE = {
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
   currentStage: "Preparing for the pre-proposal seminar — a progress-update presentation to the DAC",
-  nextMilestone: "Seminar deck ready by 16 December; pre-proposal seminar planned for 21 December 2026 (date to be confirmed)",
+  nextMilestone: "Pre-proposal seminar on Monday 21 December 2026, after 11 am (confirmed)",
   focusThisWeek: [
-    "Seminar deck draft shared for feedback",
-    "Rehearsing and refining the deck",
-    "Citation audit and mock seminars"
+    "Pre-proposal seminar on 21 December",
+    "Working through the DAC's feedback after the seminar"
   ]
 };
 
@@ -37,6 +36,84 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-12-20",
+    headline: "Final deck for the pre-proposal seminar; DAC feedback recorded",
+    did: [
+      "Confirmed the seminar date with the DAC: Monday 21 December 2026, after 11 am",
+      "Held run-throughs of the seminar with my DAC members — Prof. Papri Nath, Prof. Mukundhan K V and Prof. Abhishek Kumar Totawar — and recorded their feedback (below)",
+      "Rebuilt the deck as a stand-alone storyline for the wider PhD research community: problematization → research questions → variables under consideration → possible mechanisms → potential theoretical backing → research approach → request for feedback",
+      "Added a slide on why a precise working definition of ethical workplace behaviour is needed (Mitchell, Reynolds & Treviño, 2020), and set out how my working definition builds on existing definitions (Treviño, Weaver & Reynolds, 2006; Kaptein, 2008; Treviño et al., 2014)",
+      "Strengthened the evidence that the assumption is held over time, from 2008 to 2024 (Kaptein, 2008; Kish-Gephart et al., 2010; Sekerka, Comer & Godwin, 2014; Mitchell et al., 2020; Sumanth et al., 2024)",
+      "Paired the two 1999 challenges with recent evidence: Kundro, Croitoru & Helgason (2024) with Tenbrunsel & Messick (1999), and Babri, Davidson & Helin (2021) with Weaver & Treviño (1999)",
+      "Added two slides on possible mechanisms, with the source papers' own definitions: moral identity → moral awareness / moral conation → ethical workplace behaviour; and ethical leadership or ethical climate → moral conation → ethical workplace behaviour",
+      "Added a slide on potential theoretical backing and a three-phase research approach",
+      "Moved the slide on commonly proposed enablers (justice perceptions, ethical leadership, PsyCap, grit) to the backups",
+      "Final deck for tomorrow's seminar shared for faculty review — link below and in the Documents tab"
+    ],
+    feedback: [
+      { from: "Prof. Papri Nath (call)", points: [
+          "Following norms is compliance, not ethical behaviour; the research questions can be simplified — RQ1: antecedents of proactive, value-based ethical behaviour; RQ2: do these differ from what deters wrongdoing?",
+          "The literature review is incomplete. Kish-Gephart et al. (2010) is too old to anchor the argument; the anchor should be a paper from 2020 or later (including online-first). Identify the scholars actively working in the area and the two schools of thought that publish in reply to each other; find the latest conceptual and review papers.",
+          "Studying ethical behaviour is a strengths perspective: look at positive organisational behaviour and positive psychology work, general OB journals, AMR-type conceptual papers, leadership journals and ethics journals, and scholars working on proactive ethical behaviour.",
+          "The pre-proposal is expected to have a strong literature review and a tentative framework.",
+          "PsyCap does not seem to fit the framework (as a mediator it changes what the dependent variable is). Review what qualifies as a dependent variable in OB research — this also bears on organisational justice versus ethical workplace behaviour, since both could be end states; justice perceptions lead to follower behaviour, so the dependent variable cannot be leader-centred.",
+          "Leadership is leadership plus followership; dyadic designs are better received, which may change the unit of analysis. Suggested reading: Haslam, Alvesson & Reicher (2024), \"Zombie leadership: Dead ideas that still walk among us\", The Leadership Quarterly, 35(3), 101770.",
+          "The overlap between justice and ethical leadership is a conceptual dilemma: which is the antecedent and which the consequence?",
+          "Check with Prof. Abhishek whether the review is saturated; she would ask for more."
+        ] },
+      { from: "Prof. Mukundhan K V (call)", points: [
+          "Is the definition of ethical workplace behaviour the authors' or mine? Show the existing definitions, why each is insufficient and how the new definition is built from them; then show how the measure captures it (adapt and pretest scales).",
+          "Construct boundaries: show why ethical workplace behaviour is A and not B, and not a subset of B — top journals now expect this.",
+          "Society's moral minima is hard to defend: it varies across cultures and Indian subcultures (much of the literature is Western), changes over time, and invites state-versus-trait questions. Consider anchoring the construct in the organisational literature and distinguishing it conceptually from OCB. Asked whether routine = codified in service regulations (in-role) and extraordinary = not codified (by analogy with extra-role behaviour).",
+          "Asked whether Kaptein's \"moral norms\" are anchored in the organisation or in society (my answer: built from codes of conduct).",
+          "The field's focus on wrongdoing may simply respond to practice — an evolution, not a flaw.",
+          "The problematization looks weak: \"why only the negative side — look at it positively\" is a standard positive organisational scholarship move, a trend in the stream rather than an assumption this thesis challenges. Think deeper (for example, a root metaphor unchallenged for a long time). Gap-spotting is not weak; problematization is better; gaps still need to be discussed.",
+          "Every variable linked to ethical workplace behaviour needs a theoretical motivation; for moderators, list the candidate individual-level boundary conditions and argue why the chosen one (e.g. moral identity) fits best.",
+          "Show a tentative conceptual model (dotted lines acceptable), with open-ended research questions and one or two contextual variables. Put mechanisms on the arrows, not as boxes — testing mechanisms is not the same as testing mediation.",
+          "Felt power → ethical workplace behaviour: what is the direction without the moderator? Mechanisms must be tested, not just tenure → ethical behaviour.",
+          "Asked whether the moral constructs come from mainstream OB journals or psychology journals (borrowing a concept without its context); satisfied with Business Ethics Quarterly and Academy of Management Review.",
+          "PsyCap may have dimension-level effects even without a moral dimension; transformational leadership could replace ethical leadership as moderator; justice is an existing concept.",
+          "In his area, a pilot or feasibility check of essay 1 is expected before the pre-proposal; single-essay theses carry 6–8 hypotheses; multi-essay theses suit process models.",
+          "A non-significant result should first be checked against measurement and construct validity, not used to change the theory.",
+          "Prefers a document: send the written logic for review; changes will not affect the seminar date."
+        ] },
+      { from: "Prof. Abhishek Kumar Totawar (call)", points: [
+          "Look at moral disengagement theory.",
+          "Look at affective events theory — whether something similar can be proposed.",
+          "Design: a short qualitative study only to confirm the variables and model (not exhaustive), then a survey-based study, then qualitative work again to understand and confirm specific findings.",
+          "If no scale for ethical workplace behaviour exists, explore proxy variables (e.g. fairness); scale development may not fit a two-year timeframe."
+        ] }
+    ],
+    takeaways: [
+      "Mitchell, Reynolds & Treviño (2020): the field still struggles to define its central term, (un)ethical behaviour, and stronger definitions give greater insight. Broad definitions tend to focus on clear violations such as lying, cheating and stealing. For my thesis: this supports building a precise working definition and setting clear boundaries with neighbouring constructs.",
+      "The focus on wrongdoing has persisted over time — from Kish-Gephart et al. (2010) through Sekerka et al. (2014) and Mitchell et al. (2020) to Sumanth et al. (2024), who note limited research on what bolsters moral agency. I have not found a recent review that states outright that the field treats ethics as the absence of wrongdoing, so I do not claim one.",
+      "Recent evidence echoes the 1999 challenges, within its own scope: external legal constraints can lower employees' intrinsic motivation on moral tasks (Kundro et al., 2024 — moral–legal conflict, outcome proactivity), and codes of ethics control unethical behaviour only to a limited extent and do not by themselves empower employees' own ethical values (Babri et al., 2021). For my thesis: rules are context rather than a lever for ethical behaviour.",
+      "Social cognitive theory is the stronger main lens for the mechanisms: it is the theory used in the recent moral potency studies (Gok et al., 2023; Sumanth et al., 2024) and it also covers moral disengagement. Social information processing explains how leaders and climate signal what is valued; conservation of resources is a possible extension."
+    ],
+    questions: [
+      "Should the moral minimum be anchored in society's moral norms or in organisational norms, given that norms vary across cultures and Indian subcultures?",
+      "Can moral identity lead to moral conation, or does it mainly strengthen the effect of context on moral conation? (My proposal; untested in what I have read.)",
+      "Which contextual variables and boundary conditions belong in the model? (Not yet finalised.)",
+      "Can an existing validated measure, or a proxy, capture ethical workplace behaviour as I define it, or is a new measure needed?"
+    ],
+    decided: [
+      "Acknowledge the DAC's feedback at the seminar and revisit it after the seminar; no change of position before the DAC review",
+      "Mechanisms (tentative): moral identity as an antecedent (via moral awareness, and possibly moral conation) and as a possible moderator of the context → moral conation link; PsyCap removed from the mechanisms",
+      "Social cognitive theory as the main theoretical lens (tentative)",
+      "Moral minimum anchored, for now, in society's moral norms (Treviño et al., 2014), with cultural variation flagged as an open question (tentative)",
+      "Research approach (tentative): a short qualitative check of the variables and model, then a survey-based empirical study, then a qualitative follow-up"
+    ],
+    next: [
+      "Present the pre-proposal seminar (21 December, after 11 am)",
+      "After the seminar: work through the DAC's feedback point by point, starting with the problematization, the definition anchor, post-2020 literature and a tentative conceptual model",
+      "Read Haslam, Alvesson & Reicher (2024), moral disengagement theory, affective events theory, and the original papers behind the definitions used in the deck (Hannah, Avolio & May, 2011; Brown et al., 2005; Salancik & Pfeffer, 1978)"
+    ],
+    links: [
+      { label: "Final pre-proposal seminar deck (for faculty review)", url: "https://docs.google.com/presentation/d/1TpMCi9vjthpx71SsL3gQ5-mJj_Z8MhFu/edit?usp=sharing" }
+    ],
+    blockers: []
+  },
   {
     date: "2026-12-12",
     headline: "First full draft of the seminar deck — shared for comments",
@@ -414,11 +491,20 @@ const LOG = [
 // ---------------------------------------------------------------------
 const DOCUMENTS = [
   {
+    title: "Pre-proposal seminar deck (final, for faculty review)",
+    type: "PowerPoint",
+    version: "Final",
+    date: "2026-12-20",
+    status: "Final",
+    note: "Deck for the pre-proposal seminar on 21 December 2026.",
+    link: "https://docs.google.com/presentation/d/1TpMCi9vjthpx71SsL3gQ5-mJj_Z8MhFu/edit?usp=sharing"
+  },
+  {
     title: "Pre-proposal seminar deck (draft for comments)",
     type: "Google Slides",
     version: "Draft 1",
     date: "2026-12-12",
-    status: "Feedback requested",
+    status: "Superseded",
     note: "First full draft of the pre-proposal seminar deck (26 slides), shared for comments.",
     link: "https://docs.google.com/presentation/d/1Z77a6ybtKG7YC3PoJjwVY6mUTu6_VVBf/edit?usp=sharing"
   },
@@ -474,6 +560,15 @@ const DOCUMENTS = [
 //  One entry per article; "read" is the date it was first read.
 // ---------------------------------------------------------------------
 const READING = [
+  {
+    authors: "Mitchell, M. S., Reynolds, S. J., & Treviño, L. K.",
+    year: 2020,
+    title: "The study of behavioral ethics within organizations: A special issue introduction",
+    journal: "Personnel Psychology, 73(1), 5–17",
+    link: "https://doi.org/10.1111/peps.12381",
+    type: "Conceptual",
+    read: "2026-12-20"
+  },
   {
     authors: "DeCelles, K. A., DeRue, D. S., Margolis, J. D., & Ceranic, T. L.",
     year: 2012,
