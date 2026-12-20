@@ -59,8 +59,7 @@ const LOG = [
           "The pre-proposal is expected to have a strong literature review and a tentative framework.",
           "PsyCap does not seem to fit the framework (as a mediator it changes what the dependent variable is). Review what qualifies as a dependent variable in OB research — this also bears on organisational justice versus ethical workplace behaviour, since both could be end states; justice perceptions lead to follower behaviour, so the dependent variable cannot be leader-centred.",
           "Leadership is leadership plus followership; dyadic designs are better received, which may change the unit of analysis. Suggested reading: Haslam, Alvesson & Reicher (2024), \"Zombie leadership: Dead ideas that still walk among us\", The Leadership Quarterly, 35(3), 101770.",
-          "The overlap between justice and ethical leadership is a conceptual dilemma: which is the antecedent and which the consequence?",
-          "Check with Prof. Abhishek whether the review is saturated; she would ask for more."
+          "The overlap between justice and ethical leadership is a conceptual dilemma: which is the antecedent and which the consequence?"
         ] },
       { from: "Prof. Mukundhan K V (call)", points: [
           "Is the definition of ethical workplace behaviour the authors' or mine? Show the existing definitions, why each is insufficient and how the new definition is built from them; then show how the measure captures it (adapt and pretest scales).",
