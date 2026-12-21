@@ -10,7 +10,7 @@ const SITE = {
   programme: "PhD Research Scholar, OB & HRM — IIM Tiruchirappalli",
   title: "Thesis progress log",
   workingTopic:
-    "Organisational justice, psychological capital and ethical workplace behaviour: the role of ethical leadership across generational cohorts in Indian organisations",
+    "Beyond the absence of wrongdoing: What enables ethical workplace behaviour?",
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
   currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
