@@ -14,7 +14,7 @@ const SITE = {
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
   currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
-  nextMilestone: "Dissertation proposal presentation on 23 March 2027 — to the DAC, an external evaluator (to be decided by the DAC Chair, Prof. Abhishek Kumar Totawar) and the public. It will cover the literature review, the model and the methodology, and will decide approval to proceed with the dissertation as presented.",
+  nextMilestone: "Dissertation proposal presentation before 23 March 2027",
   focusThisWeek: [
     "Reviewing all the DAC's feedback from the pre-proposal seminar against my decisions",
     "Planning the work towards the dissertation proposal: literature review, model and methodology"
