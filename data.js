@@ -13,11 +13,11 @@ const SITE = {
     "Organisational justice, psychological capital and ethical workplace behaviour: the role of ethical leadership across generational cohorts in Indian organisations",
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
-  currentStage: "Pre-proposal seminar completed (21 December 2026); reviewing the DAC's feedback",
-  nextMilestone: "Pre-proposal seminar held on 21 December 2026; next: review of the DAC's feedback",
+  currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
+  nextMilestone: "Dissertation proposal presentation on 23 March 2027 — to the DAC, an external evaluator (to be decided by the DAC Chair, Prof. Abhishek Kumar Totawar) and the public. It will cover the literature review, the model and the methodology, and will decide approval to proceed with the dissertation as presented.",
   focusThisWeek: [
-    "Recording the DAC's seminar feedback",
-    "Reviewing all the DAC's feedback against my decisions, one item at a time"
+    "Reviewing all the DAC's feedback from the pre-proposal seminar against my decisions",
+    "Planning the work towards the dissertation proposal: literature review, model and methodology"
   ]
 };
 
