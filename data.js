@@ -13,11 +13,11 @@ const SITE = {
     "Organisational justice, psychological capital and ethical workplace behaviour: the role of ethical leadership across generational cohorts in Indian organisations",
   contact: "ganesh.ed2405010@iimtrichy.ac.in",
 
-  currentStage: "Preparing for the pre-proposal seminar — a progress-update presentation to the DAC",
-  nextMilestone: "Pre-proposal seminar on Monday 21 December 2026, after 11 am (confirmed)",
+  currentStage: "Pre-proposal seminar completed (21 December 2026); reviewing the DAC's feedback",
+  nextMilestone: "Pre-proposal seminar held on 21 December 2026; next: review of the DAC's feedback",
   focusThisWeek: [
-    "Pre-proposal seminar on 21 December",
-    "Working through the DAC's feedback after the seminar"
+    "Recording the DAC's seminar feedback",
+    "Reviewing all the DAC's feedback against my decisions, one item at a time"
   ]
 };
 
@@ -36,6 +36,56 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-12-21",
+    headline: "Pre-proposal seminar held; DAC feedback recorded",
+    did: [
+      "Presented the pre-proposal seminar to the DAC and the wider PhD research community; the full deck with the committee took about an hour",
+      "Held a separate call (about 30 minutes) with Mr. Rohit Agrawal, walking him through the problem, research questions and tentative model",
+      "Recorded the DAC's feedback from the seminar and the call (below)"
+    ],
+    feedback: [
+      { from: "Prof. Mukundhan K V (seminar)", points: [
+          "The differences between ethical workplace behaviour and its neighbouring constructs need to be clearer.",
+          "Do not use the word \"variables\" before the theory is clarified; until then, call them \"concepts\"."
+        ] },
+      { from: "Prof. Papri Nath (seminar)", points: [
+          "How unethical behaviour is defined also matters.",
+          "Use language consistently: \"wrongdoing\", \"unethical behaviour\" and similar terms are currently used interchangeably.",
+          "Can felt power act as a moderator on the moral conation route as well?",
+          "Situational strength will be related to ethical climate; explore that relationship."
+        ] },
+      { from: "Mr. Rohit Agrawal (call; practitioner perspective)", points: [
+          "From \"don'ts\" to \"desirable\": prescribed ethical behaviour mostly consists of don'ts, applied after the act. A small, broad framework (three or four items) of desirable behaviour, aligned with what the organisation wants to achieve — vision, mission, sustainability, customers and stakeholders — would keep people's orientation the same even when their actions differ. Too many prescriptive rules miss other behaviours. \"Acceptable\" is a subset of \"desirable\".",
+          "Prevention before the outcome (by analogy with preventive and condition-based maintenance): identify desirable and undesirable outcomes, the behaviour patterns that lead to them and the earlier patterns before those, and intervene early through counselling, job rotation or training rather than penalties. Captured periodically, such signals would surface high performers as well as help those at the bottom.",
+          "A single lapse need not end a career: young people may act on impulse or without knowing alternatives. On a first complaint, change the person rather than remove them; removal follows only if a second trigger occurs.",
+          "Context — work culture and work demands: the type of work, hours and rest matter (e.g. a driver on 16–18-hour duty). Justice alone is not enough; fatigue makes people vulnerable to react to a single trigger. Is the organisation sensitive enough to design work and schedules around this?",
+          "Moral identity is abstract and understood differently by different people. Where does organisational orientation come in — has the organisation set out what is desirable for each type of worker, at a behavioural and not only a technical level?",
+          "Induction and reinforcement: the behavioural component of induction has been squeezed over the years. Reinforce it repeatedly (at six months, one year, three years) through training, stories, role-plays and events, linking the organisation's requirements to the individual's.",
+          "Expected critique: why should an organisation concern itself with an employee's moral identity when it needs only their behaviour at work? Work and personal life are not fully separate, so an intervention can be presented as good for the person, not as compulsion.",
+          "The end use: what will work in practice — a framework or prescription that the research could yield."
+        ] }
+    ],
+    takeaways: [
+      "In the call with Mr. Rohit, I linked his points on \"don'ts\" versus desirable behaviour and on prevention to the challenges in my deck and to my research questions, and his point on work demands to the context and boundary conditions (leadership, ethical climate, justice perceptions). The early-intervention idea is not in my model yet; I will consider incorporating it."
+    ],
+    questions: [
+      "How should unethical behaviour be defined, and should it share the anchor of the ethical workplace behaviour minimum?",
+      "Does felt power amplify only the moral identity route, or the moral conation route too?",
+      "Are situational strength and ethical climate distinct, or part of the same family of constructs?",
+      "Whether and how the practice-oriented points (a framework of desirable behaviour, early intervention, work demands) enter the thesis — as implications, as interview themes in the first phase, or as context."
+    ],
+    decided: [
+      "No decisions changed today; all the DAC's feedback (20 and 21 December) will be reviewed against my decisions one item at a time"
+    ],
+    next: [
+      "Review all the DAC's feedback from 20 and 21 December against my decisions, one item at a time",
+      "Possible second short call with Mr. Rohit"
+    ],
+    blockers: [
+      "Prof. Abhishek's feedback on the seminar"
+    ]
+  },
   {
     date: "2026-12-20",
     headline: "Final deck for the pre-proposal seminar; DAC feedback recorded",
@@ -494,7 +544,7 @@ const DOCUMENTS = [
     type: "PowerPoint",
     version: "Final",
     date: "2026-12-20",
-    status: "Final",
+    status: "Presented",
     note: "Deck for the pre-proposal seminar on 21 December 2026.",
     link: "https://docs.google.com/presentation/d/1TpMCi9vjthpx71SsL3gQ5-mJj_Z8MhFu/edit?usp=sharing"
   },
