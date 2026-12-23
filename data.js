@@ -16,9 +16,9 @@ const SITE = {
   currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
   nextMilestone: "Dissertation proposal presentation before 23 March 2027",
   focusThisWeek: [
-    "Working through the DAC's feedback, one item at a time",
-    "CXO interviews: piloting the guide and approaching interviewees",
-    "Planning the annual-report analysis"
+    "Fixing the DAC meeting date and checking ethics clearance for interviews",
+    "Interview guide: consent form, pilot and outreach",
+    "Reading on moral identity (Aquino & Reed, 2002)"
   ]
 };
 
@@ -30,6 +30,54 @@ const COMMENTS = {
   formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSf1akEo_yOVd0OTKbpx2Bp9Kp6V2djM0ZhAa0U4KkLph3rRuA/viewform",
   dateField: "entry.1572104462",
   csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSnKCrw06siqsvoVloQo1ebDDeUnQJ3ckcpBb-Wl3PdjUTxfb-yOpDqp9gSgT3-j0M2hOOgrJiEFj8p/pub?gid=1632644063&single=true&output=csv"
+};
+
+// ---------------------------------------------------------------------
+//  PLAN — day-by-day plan (about an hour a day)
+// ---------------------------------------------------------------------
+const PLAN = {
+  intro: "About an hour a day, working towards a meeting with the DAC in the last week of January 2027, then the dissertation proposal (before 23 March 2027). Interview days depend on interviewees' availability; if a slot moves, swap it with the nearest reading day. Sundays are kept free to catch up.",
+  days: [
+    { day: "Thu 24 Dec", stream: "Admin", task: "Email Prof. Abhishek to fix a DAC meeting date in 27–29 Jan; email the research office about ethics clearance and informed consent for interviews; ask one known contact for a pilot interview on 28 Dec" },
+    { day: "Fri 25 Dec", stream: "Interviews", task: "Draft the consent form and a short outreach message for CXOs (framed around how organisations prepare and develop people, without the word \"ethics\")" },
+    { day: "Sat 26 Dec", stream: "Reading", task: "Aquino & Reed (2002), JPSP — moral identity (original source of my definition)" },
+    { day: "Sun 27 Dec", stream: "Buffer", task: "Catch up on anything pending" },
+    { day: "Mon 28 Dec", stream: "Interviews", task: "Pilot interview with a known contact; note timing and what didn't work" },
+    { day: "Tue 29 Dec", stream: "Interviews", task: "Revise the interview guide from the pilot; send outreach to 8–10 CXOs (alumni network and Prof. Abhishek's contacts)" },
+    { day: "Wed 30 Dec", stream: "MD&A", task: "Draft the coding frame (terms; framing as task, culture or compliance; proactive vs reactive; training/orientation); choose two companies and the two years to compare" },
+    { day: "Thu 31 Dec", stream: "Reading", task: "Aquino, Freeman, Reed, Lim & Felps (2009), JPSP — moral identity and situations" },
+    { day: "Fri 1 Jan", stream: "Reading", task: "Sumanth, Hannah, Herbst & Thompson (2024), JBE — ethical leadership and moral potency" },
+    { day: "Sat 2 Jan", stream: "Reading", task: "Gok et al. (2023), JOB — ethical climate, moral potency and ethically focused proactive behaviour" },
+    { day: "Sun 3 Jan", stream: "Buffer", task: "Catch up on anything pending" },
+    { day: "Mon 4 Jan", stream: "MD&A", task: "Company 1: code the MD&A section and chairman's message for both years" },
+    { day: "Tue 5 Jan", stream: "Reading", task: "Newman, Le, North-Samardzic & Cohen (2020), JBE — moral disengagement at work" },
+    { day: "Wed 6 Jan", stream: "MD&A", task: "Company 2: code the MD&A section and chairman's message for both years" },
+    { day: "Thu 7 Jan", stream: "Reading", task: "Brown, Treviño & Harrison (2005), OBHDP — ethical leadership (original definition)" },
+    { day: "Fri 8 Jan", stream: "Literature search", task: "Follow up interview outreach and confirm slots (15 min); search for evidence that ethical behaviour is treated as \"soft\" rather than part of the task" },
+    { day: "Sat 9 Jan", stream: "Reading", task: "Kuenzi, Mayer & Greenbaum (2020), Personnel Psychology — ethical leadership, ethical climate and unethical behaviour" },
+    { day: "Sun 10 Jan", stream: "Buffer", task: "Catch up on anything pending" },
+    { day: "Mon 11 Jan", stream: "Interviews", task: "CXO interview 1" },
+    { day: "Tue 12 Jan", stream: "Interviews", task: "Transcribe and code interview 1" },
+    { day: "Wed 13 Jan", stream: "Reading", task: "Bennett, Galperin, Wang & Shukla (2024), Annual Review of OP&OB — constructive and destructive norm-violating behaviour" },
+    { day: "Thu 14 Jan", stream: "Interviews", task: "CXO interview 2" },
+    { day: "Fri 15 Jan", stream: "Interviews", task: "Transcribe and code interview 2" },
+    { day: "Sat 16 Jan", stream: "Reading", task: "Aguinis & Bradley (2014), ORM — experimental vignette studies (to weigh a survey against an experiment)" },
+    { day: "Sun 17 Jan", stream: "Buffer", task: "Catch up on anything pending" },
+    { day: "Mon 18 Jan", stream: "Interviews", task: "CXO interview 3" },
+    { day: "Tue 19 Jan", stream: "Interviews", task: "Transcribe and code interview 3" },
+    { day: "Wed 20 Jan", stream: "MD&A", task: "One-page findings note from the annual-report analysis" },
+    { day: "Thu 21 Jan", stream: "Interviews", task: "One-page note on themes across the interviews" },
+    { day: "Fri 22 Jan", stream: "Model", task: "Revised model v1: concepts, mechanisms on the arrows, and the papers supporting or challenging each link" },
+    { day: "Sat 23 Jan", stream: "DAC pack", task: "Draft the pack: what changed since the seminar, model v1, early interview and annual-report findings, decisions needed from the DAC" },
+    { day: "Sun 24 Jan", stream: "DAC pack", task: "Finalise and send the pack to the DAC" },
+    { day: "Mon 25 Jan", stream: "DAC meeting", task: "Prepare talking points for the meeting" },
+    { day: "27–29 Jan", stream: "DAC meeting", task: "Meeting with the DAC (date to be confirmed); record the feedback the same day" }
+  ],
+  after: [
+    "Apply the DAC's decisions; remaining interviews",
+    "Further reading: Hannah, Avolio & May (2011) re-check; Victor & Cullen (1988); Salancik & Pfeffer (1978); Haslam, Alvesson & Reicher (2024); Giurge et al.; Perkins, Podsakoff & Welsh (2024); Kouchaki & Smith (2025); Treviño, Weaver & Reynolds (2006); Dalal (2005); Morrison (2014); affective events theory; conservation of resources; methods papers once the design is set",
+    "Chapter 1 (literature review and model), methodology, proposal deck, mock presentations"
+  ]
 };
 
 // ---------------------------------------------------------------------
