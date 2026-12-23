@@ -669,6 +669,15 @@ const LOG = [
 // ---------------------------------------------------------------------
 const DOCUMENTS = [
   {
+    title: "Master Reference List (articles to read)",
+    type: "Excel sheet",
+    version: "Updated as I go",
+    date: "2026-12-23",
+    status: "Ongoing",
+    note: "Master list of articles I plan to read for the literature review and model.",
+    link: "https://docs.google.com/spreadsheets/d/1hGDIYb6atY6Gr-5dci8Vz1VoiWbu1aps/edit?usp=sharing"
+  },
+  {
     title: "CXO Interview Guide",
     type: "Word document",
     version: "Draft v1",
