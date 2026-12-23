@@ -16,7 +16,7 @@ const SITE = {
   currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
   nextMilestone: "Dissertation proposal presentation before 23 March 2027",
   focusThisWeek: [
-    "Fixing the DAC meeting date and checking ethics clearance for interviews",
+    "Checking ethics clearance and consent for interviews",
     "Interview guide: consent form, pilot and outreach",
     "Reading on moral identity (Aquino & Reed, 2002)"
   ]
@@ -36,9 +36,9 @@ const COMMENTS = {
 //  PLAN — day-by-day plan (about an hour a day)
 // ---------------------------------------------------------------------
 const PLAN = {
-  intro: "About an hour a day, working towards a meeting with the DAC in the last week of January 2027, then the dissertation proposal (before 23 March 2027). Interview days depend on interviewees' availability; if a slot moves, swap it with the nearest reading day. Sundays are kept free to catch up.",
+  intro: "About an hour a day, working towards a meeting with the DAC in late January or the first week of February 2027 (date flexible), then the dissertation proposal (before 23 March 2027). Interview days depend on interviewees' availability; if a slot moves, swap it with the nearest reading day. Sundays are kept free to catch up.",
   days: [
-    { day: "Thu 24 Dec", stream: "Admin", task: "Email Prof. Abhishek to fix a DAC meeting date in 27–29 Jan; email the research office about ethics clearance and informed consent for interviews; ask one known contact for a pilot interview on 28 Dec" },
+    { day: "Thu 24 Dec", stream: "Admin", task: "Email the research office about ethics clearance and informed consent for interviews; ask one known contact for a pilot interview on 28 Dec" },
     { day: "Fri 25 Dec", stream: "Interviews", task: "Draft the consent form and a short outreach message for CXOs (framed around how organisations prepare and develop people, without the word \"ethics\")" },
     { day: "Sat 26 Dec", stream: "Reading", task: "Aquino & Reed (2002), JPSP — moral identity (original source of my definition)" },
     { day: "Sun 27 Dec", stream: "Buffer", task: "Catch up on anything pending" },
@@ -71,7 +71,7 @@ const PLAN = {
     { day: "Sat 23 Jan", stream: "DAC pack", task: "Draft the pack: what changed since the seminar, model v1, early interview and annual-report findings, decisions needed from the DAC" },
     { day: "Sun 24 Jan", stream: "DAC pack", task: "Finalise and send the pack to the DAC" },
     { day: "Mon 25 Jan", stream: "DAC meeting", task: "Prepare talking points for the meeting" },
-    { day: "27–29 Jan", stream: "DAC meeting", task: "Meeting with the DAC (date to be confirmed); record the feedback the same day" }
+    { day: "Late Jan / early Feb", stream: "DAC meeting", task: "Meeting with the DAC (date flexible); record the feedback the same day" }
   ],
   after: [
     "Apply the DAC's decisions; remaining interviews",
