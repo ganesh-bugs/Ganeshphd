@@ -18,7 +18,7 @@ const SITE = {
   focusThisWeek: [
     "Checking ethics clearance and consent for interviews",
     "Interview guide: consent form, pilot and outreach",
-    "Reading on moral identity (Aquino & Reed, 2002)"
+    "Reading on moral identity and moral conation (Aquino & Reed, 2002; Hannah, Avolio & May, 2011)"
   ]
 };
 
@@ -36,32 +36,32 @@ const COMMENTS = {
 //  PLAN — day-by-day plan (about an hour a day)
 // ---------------------------------------------------------------------
 const PLAN = {
-  intro: "About an hour a day, working towards a meeting with the DAC in late January or the first week of February 2027 (date flexible), then the dissertation proposal (before 23 March 2027). Interview days depend on interviewees' availability; if a slot moves, swap it with the nearest reading day. Sundays are kept free to catch up.",
+  intro: "About an hour a day, working towards a meeting with the DAC in late January or the first week of February 2027 (date flexible), then the dissertation proposal (before 23 March 2027). Interview days depend on interviewees' availability; if a slot moves, swap it with the nearest reading day. Sundays are kept free to catch up. Reading days cover two papers each (targeted reading).",
   days: [
     { day: "Thu 24 Dec", stream: "Admin", task: "Email the research office about ethics clearance and informed consent for interviews; ask one known contact for a pilot interview on 28 Dec" },
     { day: "Fri 25 Dec", stream: "Interviews", task: "Draft the consent form and a short outreach message for CXOs (framed around how organisations prepare and develop people, without the word \"ethics\")" },
-    { day: "Sat 26 Dec", stream: "Reading", task: "Aquino & Reed (2002), JPSP — moral identity (original source of my definition)" },
+    { day: "Sat 26 Dec", stream: "Reading", task: "(1) Aquino & Reed (2002), JPSP — moral identity (original source of my definition); (2) Hannah, Avolio & May (2011), AMR — re-check the moral conation definitions and page numbers" },
     { day: "Sun 27 Dec", stream: "Buffer", task: "Catch up on anything pending" },
     { day: "Mon 28 Dec", stream: "Interviews", task: "Pilot interview with a known contact; note timing and what didn't work" },
     { day: "Tue 29 Dec", stream: "Interviews", task: "Revise the interview guide from the pilot; send outreach to 8–10 CXOs (alumni network and Prof. Abhishek's contacts)" },
     { day: "Wed 30 Dec", stream: "MD&A", task: "Draft the coding frame (terms; framing as task, culture or compliance; proactive vs reactive; training/orientation); choose two companies and the two years to compare" },
-    { day: "Thu 31 Dec", stream: "Reading", task: "Aquino, Freeman, Reed, Lim & Felps (2009), JPSP — moral identity and situations" },
-    { day: "Fri 1 Jan", stream: "Reading", task: "Sumanth, Hannah, Herbst & Thompson (2024), JBE — ethical leadership and moral potency" },
-    { day: "Sat 2 Jan", stream: "Reading", task: "Gok et al. (2023), JOB — ethical climate, moral potency and ethically focused proactive behaviour" },
+    { day: "Thu 31 Dec", stream: "Reading", task: "(1) Aquino, Freeman, Reed, Lim & Felps (2009), JPSP — moral identity and situations; (2) Treviño, Weaver & Reynolds (2006), JOM — behavioural ethics review (check the p. 952 wording)" },
+    { day: "Fri 1 Jan", stream: "Reading", task: "(1) Sumanth, Hannah, Herbst & Thompson (2024), JBE — ethical leadership and moral potency; (2) Gok et al. (2023), JOB — ethical climate, moral potency and ethically focused proactive behaviour" },
+    { day: "Sat 2 Jan", stream: "Reading", task: "(1) Victor & Cullen (1988), ASQ — ethical climate (original source); (2) Kuenzi, Mayer & Greenbaum (2020), Personnel Psychology — ethical leadership, ethical climate and unethical behaviour" },
     { day: "Sun 3 Jan", stream: "Buffer", task: "Catch up on anything pending" },
     { day: "Mon 4 Jan", stream: "MD&A", task: "Company 1: code the MD&A section and chairman's message for both years" },
-    { day: "Tue 5 Jan", stream: "Reading", task: "Newman, Le, North-Samardzic & Cohen (2020), JBE — moral disengagement at work" },
+    { day: "Tue 5 Jan", stream: "Reading", task: "(1) Newman, Le, North-Samardzic & Cohen (2020), JBE — moral disengagement at work; (2) Weiss & Cropanzano (1996), Research in Organizational Behavior — affective events theory (targeted reading)" },
     { day: "Wed 6 Jan", stream: "MD&A", task: "Company 2: code the MD&A section and chairman's message for both years" },
-    { day: "Thu 7 Jan", stream: "Reading", task: "Brown, Treviño & Harrison (2005), OBHDP — ethical leadership (original definition)" },
+    { day: "Thu 7 Jan", stream: "Reading", task: "(1) Brown, Treviño & Harrison (2005), OBHDP — ethical leadership (original definition); (2) Salancik & Pfeffer (1978), ASQ — social information processing" },
     { day: "Fri 8 Jan", stream: "Literature search", task: "Follow up interview outreach and confirm slots (15 min); search for evidence that ethical behaviour is treated as \"soft\" rather than part of the task" },
-    { day: "Sat 9 Jan", stream: "Reading", task: "Kuenzi, Mayer & Greenbaum (2020), Personnel Psychology — ethical leadership, ethical climate and unethical behaviour" },
+    { day: "Sat 9 Jan", stream: "Reading", task: "(1) Haslam, Alvesson & Reicher (2024), The Leadership Quarterly — \"zombie leadership\"; (2) Giurge, van Dijke, Zheng & De Cremer, The Leadership Quarterly — power and moral reasoning (year to confirm)" },
     { day: "Sun 10 Jan", stream: "Buffer", task: "Catch up on anything pending" },
     { day: "Mon 11 Jan", stream: "Interviews", task: "CXO interview 1" },
     { day: "Tue 12 Jan", stream: "Interviews", task: "Transcribe and code interview 1" },
-    { day: "Wed 13 Jan", stream: "Reading", task: "Bennett, Galperin, Wang & Shukla (2024), Annual Review of OP&OB — constructive and destructive norm-violating behaviour" },
+    { day: "Wed 13 Jan", stream: "Reading", task: "(1) Bennett, Galperin, Wang & Shukla (2024), Annual Review of OP&OB — constructive and destructive norm-violating behaviour; (2) Perkins, Podsakoff & Welsh (2024), Academy of Management Annals — within-person ethical and unethical behaviour" },
     { day: "Thu 14 Jan", stream: "Interviews", task: "CXO interview 2" },
     { day: "Fri 15 Jan", stream: "Interviews", task: "Transcribe and code interview 2" },
-    { day: "Sat 16 Jan", stream: "Reading", task: "Aguinis & Bradley (2014), ORM — experimental vignette studies (to weigh a survey against an experiment)" },
+    { day: "Sat 16 Jan", stream: "Reading", task: "(1) Aguinis & Bradley (2014), ORM — experimental vignette studies; (2) Venkatesh, Brown & Bala (2013), MIS Quarterly — mixed-methods guidelines (to weigh a survey against an experiment)" },
     { day: "Sun 17 Jan", stream: "Buffer", task: "Catch up on anything pending" },
     { day: "Mon 18 Jan", stream: "Interviews", task: "CXO interview 3" },
     { day: "Tue 19 Jan", stream: "Interviews", task: "Transcribe and code interview 3" },
@@ -75,7 +75,7 @@ const PLAN = {
   ],
   after: [
     "Apply the DAC's decisions; remaining interviews",
-    "Further reading: Hannah, Avolio & May (2011) re-check; Victor & Cullen (1988); Salancik & Pfeffer (1978); Haslam, Alvesson & Reicher (2024); Giurge et al.; Perkins, Podsakoff & Welsh (2024); Kouchaki & Smith (2025); Treviño, Weaver & Reynolds (2006); Dalal (2005); Morrison (2014); affective events theory; conservation of resources; methods papers once the design is set",
+    "Further reading: Kouchaki & Smith (2025); Dalal (2005); Morrison (2014); Mo, Lupoli, Newman & Umphress (2023); Gill (2026); Johns (2006); Hobfoll et al. (2018) on conservation of resources; Kundro et al. (2024), Babri et al. (2021) and Sekerka et al. (2014) in full; Rudolph et al. (2021) on generations; methods papers once the design is set",
     "Chapter 1 (literature review and model), methodology, proposal deck, mock presentations"
   ]
 };
