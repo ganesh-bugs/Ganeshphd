@@ -16,8 +16,9 @@ const SITE = {
   currentStage: "Preparing the dissertation proposal (pre-proposal seminar completed on 21 December 2026)",
   nextMilestone: "Dissertation proposal presentation before 23 March 2027",
   focusThisWeek: [
-    "Reviewing all the DAC's feedback from the pre-proposal seminar against my decisions",
-    "Planning the work towards the dissertation proposal: literature review, model and methodology"
+    "Working through the DAC's feedback, one item at a time",
+    "CXO interviews: piloting the guide and approaching interviewees",
+    "Planning the annual-report analysis"
   ]
 };
 
@@ -36,6 +37,67 @@ const COMMENTS = {
 //  Fields: headline, did, takeaways, decided, next, blockers (all lists)
 // ---------------------------------------------------------------------
 const LOG = [
+  {
+    date: "2026-12-23",
+    headline: "DAC Chair's feedback; scope narrowed to routine behaviour; CXO interview guide drafted",
+    did: [
+      "Discussed the seminar and next steps with Prof. Abhishek Kumar Totawar (DAC Chair) on a call, and recorded his feedback (below)",
+      "Set the order for working through all the DAC's feedback: (1) scope; (2) interview guide and CXO outreach; (3) annual-report analysis; (4) evidence for the \"ethics is soft, not task\" assumption; (5) language fixes; (6) larger model questions after the first interviews",
+      "Worked through item 1 (scope) and started item 2: drafted the CXO interview guide, with function-specific versions of the scenario (general, marketing, finance, sales, operations/manufacturing, technology/IT, procurement/supply chain)",
+      "Shared the CXO interview guide (draft v1) for my guides — link below and in the Documents tab"
+    ],
+    feedback: [
+      { from: "Prof. Abhishek Kumar Totawar (call, and notes from the seminar)", points: [
+          "According to Prof. Papri Nath, the seminar went very well compared with the CQE presentation.",
+          "Scope is limited to the ethical part: training in other behaviours (soft skills in general) is out of scope.",
+          "Check Mr. Rohit's points against the literature — e.g. how many organisations actually do ethics orientation, and what sources such as the Personnel Psychology paper cited in my seminar say about training and orientation.",
+          "One possible reading: organisations bring in reinforcement as a reaction, after finding unethical behaviour — which would suggest that reacting costs more than acting proactively.",
+          "A possible contribution: the commonsense view (cf. Blake & Mouton; situational leadership) treats ethical behaviour as \"soft\" — on the relationship side, not the task side. One of the biggest contributions could be to overturn that assumption: ethical behaviour contributes directly to the task, and indirectly to everything else, culture included.",
+          "Establish the need for the study in a way similar to analyses of how often CEOs mention culture in earnings calls over time (e.g. a Gartner report).",
+          "Practitioner interviews to establish the need: talk to 5–7 people (3–4 also acceptable), with Mr. Rohit's conversation as the baseline; business leaders at CXO level, not HR (document why HR is excluded); semi-structured, opening with how training, induction or orientation has evolved over the last 10–15 years; bring in ethics late through subtle probes using proxy terms such as fairness; use scenario-based questions. He offered to help identify interviewees.",
+          "Secondary data: analyse two or three published documents — the Management Discussion and Analysis sections of annual reports, chairman's messages, CEO earnings-call speeches.",
+          "Finalise the model by combining the interviews, the secondary-data analysis and the literature.",
+          "Theory: latching on to a grand theory such as Bandura's social cognitive / moral agency perspective is good; Bandura also wrote on the agentic perspective and moral disengagement.",
+          "Even without felt power there are too many variables in the model; felt power is not yet placed anywhere.",
+          "Chapter 1 could be a detailed literature review (not a systematic review) ending in a theoretical model with four levels of antecedents of ethical workplace behaviour — societal/cultural; organisational (including leadership and psychological safety); team; individual — with moral identity or moral conation as intermediary variables, mapping how many researchers have studied each (\"bad apples\" and \"bad barrels\").",
+          "Characteristics of the moral issue are a situational variable across all levels — stable vs crisis, highly structured vs low-structure organisations — i.e. situational strength.",
+          "Values can be put on hold in a role or situation (e.g. \"unyielding integrity\" as a value claim); moral disengagement explains how people \"put a brake\" on their values.",
+          "Illustrations of terminal and instrumental values (Rokeach) and of utilitarian justification.",
+          "Focus on routine situations, not crises, since behaviour in a crisis is hard to measure; the theorising would be that people who show a strong moral identity in routine times are likely to behave the same way in a crisis.",
+          "Implication: be proactive, not knee-jerk — train and orient at staggered intervals to a plan, rather than as a checkbox or only after a need is seen.",
+          "\"Ethical workplace behaviour\" sounds mundane; the thesis needs a compelling term for its central construct, linked to the existing literature.",
+          "A possible new construct combining moral identity and felt power (and possibly a third element such as \"way power\" — the ability to construct pathways and foresee consequences — or \"unyielding\"), as a leadership archetype (\"ethical leadership potential\"), built step by step; moral identity is non-negotiable.",
+          "Design: the final study could be an experiment or quasi-experiment combining survey and video vignettes with executive-education participants — pre-measure, an animated story, a short training or orientation, post-measure, a decision, and a follow-up on reasons about 15 days later — possibly also as a short online, gamified version, allowing analysis by gender and generation. For the dissertation proposal, the methodology can simply say \"survey\".",
+          "Anticipated question — how close are stated choices to real behaviour? His answer: identity formation; if a person has built the decision into their identity, it depends on the person, not the situation.",
+          "Seminar notes (model sketch): four levels of context → moral conation (courage, efficacy, ownership) → ethical workplace behaviour, with moral identity moderating the context → moral conation link; also noted the \"crowding-out effect of rules and constraints\" as a possible framing."
+        ] }
+    ],
+    takeaways: [
+      "Routine ethical behaviour is common at work, so it carries more practical implications; that is why I am making it the primary focus.",
+      "The CXO interviews are a study before the proposal, to build a strong rationale for the dissertation and support the model; they are exploratory practitioner input alongside the literature, not proof of the model. To avoid steering answers, the conversation does not raise ethics or the model's concepts directly; ethical behaviour is probed subtly at the end."
+    ],
+    questions: [
+      "Should the final study be a survey or a survey experiment with video vignettes, and what should the proposal state?",
+      "Should I develop a new composite construct (moral identity and felt power, possibly with a third element), and rename the central construct?",
+      "Is there A/A* evidence that ethical behaviour is commonly treated as \"soft\" rather than part of the task?",
+      "How does a four-level chapter 1 framework fit my individual-level focus?"
+    ],
+    decided: [
+      "Scope (tentative): routine ethical workplace behaviour becomes the primary focus. Extraordinary ethical behaviour is not dropped: it stays in the definition and construct boundaries, and is taken further if evidence for it emerges in the practitioner conversations or the literature",
+      "CXO interviews (tentative): a pre-proposal study, separate from the later qualitative phase, to build the rationale for the dissertation proposal; ethics is probed subtly at the end. The small qualitative check of the model moves to after the proposal is approved",
+      "Interview structure (tentative): combine the evolution of induction and orientation (Prof. Abhishek's opener) with recalled situations; accept accounts about others and about the interviewee, as they are comfortable",
+      "I will keep working on the DAC's feedback a little every day"
+    ],
+    next: [
+      "Pilot the interview guide with one person, then approach CXOs from my alumni network (Prof. Abhishek to help identify interviewees)",
+      "Check the institute's requirements for research-ethics clearance and informed consent before the first recorded interview",
+      "Plan the analysis of annual reports (MD&A sections, chairman's messages), starting with two or three documents"
+    ],
+    links: [
+      { label: "CXO Interview Guide (draft v1)", url: "https://docs.google.com/document/d/1n1AvTxsm7i5w-xiKwGxOuuRlAIQ5qTuT/edit?usp=sharing" }
+    ],
+    blockers: []
+  },
   {
     date: "2026-12-21",
     headline: "Pre-proposal seminar held; DAC feedback recorded",
@@ -539,6 +601,15 @@ const LOG = [
 //  DOCUMENTS — paste the Google Drive link for each file in "link".
 // ---------------------------------------------------------------------
 const DOCUMENTS = [
+  {
+    title: "CXO Interview Guide",
+    type: "Word document",
+    version: "Draft v1",
+    date: "2026-12-23",
+    status: "Draft",
+    note: "Semi-structured interview guide for CXO-level business leaders (about 45 minutes), with function-specific scenarios.",
+    link: "https://docs.google.com/document/d/1n1AvTxsm7i5w-xiKwGxOuuRlAIQ5qTuT/edit?usp=sharing"
+  },
   {
     title: "Pre-proposal seminar deck (final, for faculty review)",
     type: "PowerPoint",
