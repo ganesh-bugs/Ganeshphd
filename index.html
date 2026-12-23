@@ -209,6 +209,7 @@
 
   <section id="tab-plan" role="tabpanel" hidden>
     <div class="card"><h3>Day-by-day plan</h3><p id="planIntro"></p><div id="planDays"></div></div>
+    <div class="card"><h3>Questions to put to the DAC</h3><ul class="clean" id="planDecisions"></ul></div>
     <div class="card"><h3>After the DAC meeting (February – March)</h3><ul class="clean" id="planAfter"></ul></div>
   </section>
 
@@ -298,6 +299,7 @@
     $("planDays").innerHTML = `<table class="tbl plan"><thead><tr><th>Day</th><th>Stream</th><th>Task</th></tr></thead><tbody>${
       PLAN.days.map(d => `<tr><td class="nowrap">${esc(d.day)}</td><td class="nowrap">${esc(d.stream)}</td><td>${esc(d.task)}</td></tr>`).join("")}</tbody></table>`;
     $("planAfter").innerHTML = li(PLAN.after);
+    if (PLAN.decisions) $("planDecisions").innerHTML = li(PLAN.decisions);
   }
 
   // Guide comments: loaded from the published sheet; shown under the matching day
